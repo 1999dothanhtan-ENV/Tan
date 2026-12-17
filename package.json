@@ -1,0 +1,25 @@
+{
+  "name": "wwtp-design-3d",
+  "private": true,
+  "version": "5.0.0",
+  "type": "module",
+  "description": "WWTP Design 3D — Academic Edition (v5.0): 3D Wastewater Treatment Plant Engineering Simulation",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "verify": "node src/designEngine/verifyDesignEngine.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.7",
+    "@vitejs/plugin-react": "^4.5.0",
+    "tailwindcss": "^4.1.7",
+    "vite": "^6.3.5"
+  }
+}
